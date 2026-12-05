@@ -1,0 +1,2 @@
+# Os bytes são a verdade: o app confere o SHA-256 de cada arquivo, então nenhum filtro de fim de linha pode mexer neles.
+* -text

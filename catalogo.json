@@ -1,0 +1,12 @@
+{
+  "pacotes": [
+    {
+      "id": "sede-bonita",
+      "versao": "1.1.0",
+      "nome": "Sede 3D bonita",
+      "descricao": "Personagens modelados e animados, mobília, luz e sombra para a Sede 3D.",
+      "tamanhoTotal": 3082568,
+      "manifesto": "sede-bonita/1.1.0/manifesto.json"
+    }
+  ]
+}
