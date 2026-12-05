@@ -1,0 +1,54 @@
+{
+  "id": "sede-bonita",
+  "versao": "1.2.0",
+  "nome": "Sede 3D bonita",
+  "descricao": "Personagens modelados e animados, mobília, luz e sombra para a Sede 3D.",
+  "entrada": "sede-bonita.js",
+  "requer": {
+    "webgl2": true,
+    "react": "19"
+  },
+  "tamanhoTotal": 3092082,
+  "arquivos": [
+    {
+      "caminho": "NOTICE.md",
+      "tamanho": 3558,
+      "sha256": "ca6f53dae743b9b9999731bcc59cc460e1c1f880bc3eb4f3a98169e0c113043e"
+    },
+    {
+      "caminho": "assets/T_Eye_Brown.png",
+      "tamanho": 35958,
+      "sha256": "d08e3356a83211bc6ca21fe3a8e39f4b5c1a3b8f85457fc2c0fb57be09935025"
+    },
+    {
+      "caminho": "assets/cabelos.glb",
+      "tamanho": 280176,
+      "sha256": "e97e374b41ba8217d048172ab6b139fd69f80d83b46fc05154dcd71c1f4d69fc"
+    },
+    {
+      "caminho": "assets/corpo-feminino.glb",
+      "tamanho": 507396,
+      "sha256": "2e82e8d7348da2c3b118b00bdf04fae87affac939d7dc28995ef456657bc8fa6"
+    },
+    {
+      "caminho": "assets/corpo-masculino.glb",
+      "tamanho": 487176,
+      "sha256": "a1a87e390d7eb156642b7def7dde45030b98f546241c1306db6e1ca61d198045"
+    },
+    {
+      "caminho": "assets/manequim-animacoes.glb",
+      "tamanho": 739324,
+      "sha256": "b7d7ce43ef8646cae997da92cbdfd027a02646b5c764ed9e2e5c6a9af857cc4f"
+    },
+    {
+      "caminho": "assets/mobilia.glb",
+      "tamanho": 216372,
+      "sha256": "fb1f5f74b53c251fde1ec1e5dce72433ad5efbb87cf80676535635d979ff121e"
+    },
+    {
+      "caminho": "sede-bonita.js",
+      "tamanho": 822122,
+      "sha256": "251418aa995cc09f79d645b9ee50c72c76bce7ac1c06d5f697a1a769982c0e70"
+    }
+  ]
+}

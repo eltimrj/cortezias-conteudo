@@ -1,6 +1,6 @@
 # Conteúdo adicional
 
-Este repositório guarda **só binários**: os pacotes de conteúdo adicional que o app Escritório baixa por dentro dele, sob
+Este repositório guarda **só binários**: os pacotes de conteúdo adicional que o Cortezias Management baixa por dentro dele, sob
 demanda (modelos 3D, texturas e o módulo que desenha a cena). Não tem código-fonte, não tem build e ninguém trabalha nele à
 mão: ele é preenchido por um script do repositório do app (`npm run conteudo:publicar`), que valida tudo antes de copiar.
 
