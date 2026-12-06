@@ -2,11 +2,11 @@
   "pacotes": [
     {
       "id": "sede-bonita",
-      "versao": "1.4.0",
+      "versao": "1.4.1",
       "nome": "Sede 3D bonita",
       "descricao": "Personagens modelados e animados, mobília, luz e sombra para a Sede 3D.",
-      "tamanhoTotal": 3108922,
-      "manifesto": "sede-bonita/1.4.0/manifesto.json"
+      "tamanhoTotal": 3108954,
+      "manifesto": "sede-bonita/1.4.1/manifesto.json"
     }
   ]
 }
